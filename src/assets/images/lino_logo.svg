@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="36" fill="#EBE6DF"/>
+  <!-- Soft blush-pink watercolor splash matching original logo -->
+  <path d="M56 70C38 72 28 96 32 126C36 156 54 176 74 176C94 176 108 152 106 122C104 92 78 68 56 70Z" fill="#F6CFD6" fill-opacity="0.88"/>
+  <path d="M44 102C36 120 40 152 60 166C78 178 100 158 100 132C100 108 82 86 64 88C54 89 48 94 44 102Z" fill="#F2BFC8" fill-opacity="0.55"/>
+  <!-- Script monogram flourish -->
+  <path d="M62 114C66 96 76 86 78 96C80 108 66 136 58 148C54 154 64 152 74 138C82 126 88 112 92 108C94 118 86 142 78 154" stroke="#171615" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- LINO. EYNAK Typography -->
+  <text x="114" y="122" fill="#171615" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" font-weight="800" letter-spacing="1.5">LINO.</text>
+  <text x="116" y="144" fill="#171615" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="4.2">EYNAK</text>
+</svg>

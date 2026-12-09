@@ -1,0 +1,8 @@
+{
+  "name": "لینو عینک",
+  "description": "پیش‌نمایش فروشگاه اینترنتی لینو عینک—فروش آنلاین انواع عینک آفتابی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
